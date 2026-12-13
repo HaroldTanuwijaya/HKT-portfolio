@@ -8,6 +8,7 @@
   <meta property="og:title" content="Harold Tanuwijaya · AI Engineer">
   <meta property="og:description" content="LLM agents and RAG systems in production: 80% faster sales orders, 70% less manual reporting, 90%+ RAG answer accuracy.">
   <meta property="og:type" content="website">
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -28,121 +29,185 @@
 
   <section class="hero">
     <div class="wrap">
-      <p class="label">AI Engineer · Remote · UTC+7</p>
+      <p class="status"><span class="status-dot" aria-hidden="true"></span>AI Engineer in Indonesia (UTC+7), open to remote roles</p>
       <h1>I build LLM agents and RAG systems that businesses actually use.</h1>
-      <p class="lead">Python and FastAPI services, Claude API and local models, connected to real sales, finance and HR systems. Based in Indonesia, open to remote roles with US/EU overlap.</p>
+      <p class="lead">Python and FastAPI services, Claude API and local models, wired into real sales, finance and HR systems.</p>
       <div class="actions">
         <a class="btn btn-primary" href="cv/Harold-Tanuwijaya-AI-Engineer-CV.pdf">Download CV</a>
         <a class="btn" href="https://github.com/HaroldTanuwijaya">GitHub</a>
         <a class="btn" href="https://www.linkedin.com/in/haroldtanuwijaya/">LinkedIn</a>
         <a class="btn" href="mailto:haroldtanu@gmail.com">Email</a>
       </div>
-      <div class="stats">
-        <div class="stat"><strong>80%</strong><span>faster sales-order processing</span></div>
-        <div class="stat"><strong>70%</strong><span>less manual reporting work</span></div>
-        <div class="stat"><strong>90%+</strong><span>RAG answer accuracy</span></div>
-      </div>
+
+      <figure class="system">
+        <svg class="system-wide" viewBox="0 0 1000 330" role="group" aria-labelledby="system-title">
+          <title id="system-title">Three systems I built at Maharum. Sales chat, report requests and staff questions go to AI agents on Claude API and local Qwen, which use tools, internal APIs and a pgvector store to produce sales orders 80% faster, reports with 70% less manual work, and answers with 90%+ accuracy.</title>
+          <g class="wires">
+            <path class="wire" d="M170 60H250M430 60H510M690 60H770"/>
+            <path class="wire" d="M170 165H250M430 165H510M690 165H770"/>
+            <path class="wire" d="M170 270H250M430 270H510M690 270H770"/>
+          </g>
+          <g aria-hidden="true">
+            <circle class="packet" r="4.5"><animateMotion dur="2.6s" fill="freeze" path="M170 60H770" calcMode="spline" keyTimes="0;0.15;1" keyPoints="0;0;1" keySplines="0 0 1 1;0.16 1 0.3 1"/></circle>
+            <circle class="packet" r="4.5"><animateMotion dur="2.9s" fill="freeze" path="M170 165H770" calcMode="spline" keyTimes="0;0.3;1" keyPoints="0;0;1" keySplines="0 0 1 1;0.16 1 0.3 1"/></circle>
+            <circle class="packet" r="4.5"><animateMotion dur="3.2s" fill="freeze" path="M170 270H770" calcMode="spline" keyTimes="0;0.45;1" keyPoints="0;0;1" keySplines="0 0 1 1;0.16 1 0.3 1"/></circle>
+          </g>
+          <g class="node" font-size="15" text-anchor="middle">
+            <rect x="0" y="32" width="170" height="56" rx="6"/><text x="85" y="65">Sales chat</text>
+            <rect x="0" y="137" width="170" height="56" rx="6"/><text x="85" y="170">Report request</text>
+            <rect x="0" y="242" width="170" height="56" rx="6"/><text x="85" y="275">Staff question</text>
+          </g>
+          <g class="agent" text-anchor="middle">
+            <rect x="250" y="20" width="180" height="290" rx="8"/>
+            <text x="340" y="140" font-size="17" font-weight="700">AI agents</text>
+            <text class="sub" x="340" y="168" font-size="14">Claude API</text>
+            <text class="sub" x="340" y="189" font-size="14">Qwen · Ollama</text>
+            <text class="sub" x="340" y="210" font-size="14">FastAPI</text>
+          </g>
+          <g class="node" text-anchor="middle">
+            <rect x="510" y="32" width="180" height="56" rx="6"/><text x="600" y="57" font-size="15">Tools</text><text class="sub" x="600" y="76" font-size="13">company system</text>
+            <rect x="510" y="137" width="180" height="56" rx="6"/><text x="600" y="162" font-size="15">Internal APIs</text><text class="sub" x="600" y="181" font-size="13">finance · sales</text>
+            <rect x="510" y="242" width="180" height="56" rx="6"/><text x="600" y="267" font-size="15">pgvector</text><text class="sub" x="600" y="286" font-size="13">company documents</text>
+          </g>
+          <a class="out" href="work/sales-order-agent.html" aria-label="Sales-order agent case study: 80% faster">
+            <rect x="770" y="28" width="230" height="64" rx="6"/>
+            <text x="790" y="55" font-size="15">Sales order</text>
+            <text class="result" x="790" y="78" font-size="15">80% faster →</text>
+          </a>
+          <a class="out" href="work/reporting-agents.html" aria-label="Reporting agents case study: 70% less manual work">
+            <rect x="770" y="133" width="230" height="64" rx="6"/>
+            <text x="790" y="160" font-size="15">Report</text>
+            <text class="result" x="790" y="183" font-size="15">70% less manual →</text>
+          </a>
+          <a class="out" href="work/company-rag.html" aria-label="Company knowledge RAG case study: 90%+ accuracy">
+            <rect x="770" y="238" width="230" height="64" rx="6"/>
+            <text x="790" y="265" font-size="15">Answer</text>
+            <text class="result" x="790" y="288" font-size="15">90%+ accurate →</text>
+          </a>
+        </svg>
+
+        <ul class="flows system-mobile">
+          <li><a href="work/sales-order-agent.html"><span class="path">Sales chat → AI agent → tools</span><span class="outcome"><span class="num">80%</span>faster sales orders →</span></a></li>
+          <li><a href="work/reporting-agents.html"><span class="path">Report request → AI agent → internal APIs</span><span class="outcome"><span class="num">70%</span>less manual reporting →</span></a></li>
+          <li><a href="work/company-rag.html"><span class="path">Staff question → RAG → pgvector</span><span class="outcome"><span class="num">90%+</span>answer accuracy →</span></a></li>
+        </ul>
+
+        <figcaption class="system-caption"><span>Three systems I built at Maharum. Open an outcome to read the case study.</span><span>Simplified; internal details are confidential.</span></figcaption>
+      </figure>
     </div>
   </section>
 
   <section class="section" id="work">
     <div class="wrap">
-      <h2>Case studies</h2>
-      <div class="grid">
-
-        <a class="card" href="work/sales-order-agent.html">
-          <p class="label">Maharum</p>
-          <h3>Sales-order agent</h3>
-          <div class="diagram" aria-hidden="true">
-            <svg viewBox="0 0 300 54">
-              <g font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#111">
-                <rect x="1" y="12" width="64" height="30" rx="4" fill="#fff" stroke="#555"/><text x="33" y="31" text-anchor="middle">Sales chat</text>
-                <rect x="78" y="12" width="64" height="30" rx="4" fill="#fff" stroke="#555"/><text x="110" y="31" text-anchor="middle">Agent</text>
-                <rect x="155" y="12" width="64" height="30" rx="4" fill="#fff" stroke="#555"/><text x="187" y="31" text-anchor="middle">Tools</text>
-                <rect x="232" y="12" width="66" height="30" rx="4" fill="#fff" stroke="#1f4e8c" stroke-width="1.5"/><text x="265" y="31" text-anchor="middle">Order</text>
-              </g>
-              <g stroke="#555"><path d="M65 27h13M142 27h13M219 27h13"/></g>
-            </svg>
-          </div>
-          <p>Agentic chatbot that helps the sales team create sales orders. <span class="result">80% faster</span></p>
-          <span class="more">Read case study →</span>
-        </a>
-
-        <a class="card" href="work/reporting-agents.html">
-          <p class="label">Maharum</p>
-          <h3>Reporting agents</h3>
-          <div class="diagram" aria-hidden="true">
-            <svg viewBox="0 0 300 54">
-              <g font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#111">
-                <rect x="1" y="12" width="64" height="30" rx="4" fill="#fff" stroke="#555"/><text x="33" y="31" text-anchor="middle">Request</text>
-                <rect x="78" y="12" width="64" height="30" rx="4" fill="#fff" stroke="#555"/><text x="110" y="31" text-anchor="middle">Agent</text>
-                <rect x="155" y="12" width="64" height="30" rx="4" fill="#fff" stroke="#555"/><text x="187" y="31" text-anchor="middle">APIs</text>
-                <rect x="232" y="12" width="66" height="30" rx="4" fill="#fff" stroke="#1f4e8c" stroke-width="1.5"/><text x="265" y="31" text-anchor="middle">Report</text>
-              </g>
-              <g stroke="#555"><path d="M65 27h13M142 27h13M219 27h13"/></g>
-            </svg>
-          </div>
-          <p>Agents that build finance and canvassing reports and handle sample requests. <span class="result">70% less manual work</span></p>
-          <span class="more">Read case study →</span>
-        </a>
-
-        <a class="card" href="work/company-rag.html">
-          <p class="label">Maharum</p>
-          <h3>Company knowledge RAG</h3>
-          <div class="diagram" aria-hidden="true">
-            <svg viewBox="0 0 300 54">
-              <g font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#111">
-                <rect x="1" y="12" width="64" height="30" rx="4" fill="#fff" stroke="#555"/><text x="33" y="31" text-anchor="middle">Question</text>
-                <rect x="78" y="12" width="64" height="30" rx="4" fill="#fff" stroke="#555"/><text x="110" y="31" text-anchor="middle">pgvector</text>
-                <rect x="155" y="12" width="64" height="30" rx="4" fill="#fff" stroke="#555"/><text x="187" y="31" text-anchor="middle">LLM</text>
-                <rect x="232" y="12" width="66" height="30" rx="4" fill="#fff" stroke="#1f4e8c" stroke-width="1.5"/><text x="265" y="31" text-anchor="middle">Answer</text>
-              </g>
-              <g stroke="#555"><path d="M65 27h13M142 27h13M219 27h13"/></g>
-            </svg>
-          </div>
-          <p>Staff ask questions about company documents and data in plain language. <span class="result">90%+ accuracy</span></p>
-          <span class="more">Read case study →</span>
-        </a>
-
+      <div class="section-head">
+        <h2>Case studies</h2>
+        <p>What each system does, how it is built, and what changed for the people using it.</p>
       </div>
+
+      <article class="case-row">
+        <div>
+          <h3>Sales-order agent</h3>
+          <p class="meta">Maharum Group · AI Engineer</p>
+          <p class="figure-result num">80%</p>
+          <p class="figure-label">faster sales-order processing, and lower labor costs</p>
+          <p>An agentic chatbot in the sales module. The sales team describes the order; an agent on the Claude API calls the system's tools and creates it.</p>
+          <a class="arrow-link" href="work/sales-order-agent.html">Read the case study →</a>
+        </div>
+        <div class="case-figure" aria-hidden="true">
+          <svg viewBox="0 0 320 60">
+            <g font-size="10" text-anchor="middle">
+              <rect x="1" y="12" width="66" height="36" rx="5" fill="#fff" stroke="#8a929c"/><text x="34" y="34">Chat</text>
+              <rect x="84" y="12" width="66" height="36" rx="5" fill="#fff" stroke="#111418"/><text x="117" y="34">Agent</text>
+              <rect x="167" y="12" width="66" height="36" rx="5" fill="#fff" stroke="#8a929c"/><text x="200" y="34">Tools</text>
+              <rect x="250" y="12" width="68" height="36" rx="5" fill="#edf2f8" stroke="#1f4e8c" stroke-width="1.5"/><text x="284" y="34" fill="#1f4e8c">Order</text>
+            </g>
+            <path d="M67 30h17M150 30h17M233 30h17" stroke="#8a929c"/>
+          </svg>
+        </div>
+      </article>
+
+      <article class="case-row">
+        <div>
+          <h3>Reporting agents</h3>
+          <p class="meta">Maharum Group · AI Engineer</p>
+          <p class="figure-result num">70%</p>
+          <p class="figure-label">less manual processing time</p>
+          <p>Tool-using agents that call internal APIs to put together recurring finance and sales canvassing reports, and handle product sample requests.</p>
+          <a class="arrow-link" href="work/reporting-agents.html">Read the case study →</a>
+        </div>
+        <div class="case-figure" aria-hidden="true">
+          <svg viewBox="0 0 320 60">
+            <g font-size="10" text-anchor="middle">
+              <rect x="1" y="12" width="66" height="36" rx="5" fill="#fff" stroke="#8a929c"/><text x="34" y="34">Request</text>
+              <rect x="84" y="12" width="66" height="36" rx="5" fill="#fff" stroke="#111418"/><text x="117" y="34">Agent</text>
+              <rect x="167" y="12" width="66" height="36" rx="5" fill="#fff" stroke="#8a929c"/><text x="200" y="34">APIs</text>
+              <rect x="250" y="12" width="68" height="36" rx="5" fill="#edf2f8" stroke="#1f4e8c" stroke-width="1.5"/><text x="284" y="34" fill="#1f4e8c">Report</text>
+            </g>
+            <path d="M67 30h17M150 30h17M233 30h17" stroke="#8a929c"/>
+          </svg>
+        </div>
+      </article>
+
+      <article class="case-row">
+        <div>
+          <h3>Company knowledge RAG</h3>
+          <p class="meta">Maharum Group · AI Engineer</p>
+          <p class="figure-result num">90%+</p>
+          <p class="figure-label">answer accuracy</p>
+          <p>Staff in HR, Finance and Sales ask questions about company documents and data in plain language. LangChain and pgvector, with Claude API or local Qwen.</p>
+          <a class="arrow-link" href="work/company-rag.html">Read the case study →</a>
+        </div>
+        <div class="case-figure" aria-hidden="true">
+          <svg viewBox="0 0 320 60">
+            <g font-size="10" text-anchor="middle">
+              <rect x="1" y="12" width="66" height="36" rx="5" fill="#fff" stroke="#8a929c"/><text x="34" y="34">Question</text>
+              <rect x="84" y="12" width="66" height="36" rx="5" fill="#fff" stroke="#8a929c"/><text x="117" y="34">pgvector</text>
+              <rect x="167" y="12" width="66" height="36" rx="5" fill="#fff" stroke="#111418"/><text x="200" y="34">LLM</text>
+              <rect x="250" y="12" width="68" height="36" rx="5" fill="#edf2f8" stroke="#1f4e8c" stroke-width="1.5"/><text x="284" y="34" fill="#1f4e8c">Answer</text>
+            </g>
+            <path d="M67 30h17M150 30h17M233 30h17" stroke="#8a929c"/>
+          </svg>
+        </div>
+      </article>
     </div>
   </section>
 
   <section class="section" id="projects">
     <div class="wrap">
-      <h2>Things I built on my own</h2>
-      <div class="grid">
-        <div class="card">
+      <div class="section-head">
+        <h2>Things I built on my own</h2>
+        <p>Side projects, from a SaaS product to NLP research.</p>
+      </div>
+      <ul class="index">
+        <li>
           <h3>Stokoko</h3>
-          <p>Multi-tenant inventory SaaS for Indonesian small shops. Built solo: auth and roles, multi-unit pricing, per-warehouse stock with FIFO cost layers, WhatsApp automation. 1,000+ automated tests.</p>
-          <div class="tags"><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">React</span><span class="tag">TypeScript</span></div>
-          <a class="more" href="https://stokoko-demo.vercel.app">Live demo →</a>
-        </div>
-        <div class="card">
+          <p>Multi-tenant inventory SaaS for Indonesian small businesses. Built solo: auth and roles, multi-unit pricing, per-warehouse stock with FIFO cost layers, WhatsApp automation, 1,000+ automated tests.</p>
+          <div class="stack">FastAPI · PostgreSQL<br>React · TypeScript<br><a href="https://stokoko-demo.vercel.app">Live demo →</a></div>
+        </li>
+        <li>
           <h3>Indonesian review summarizer</h3>
-          <p>Fine-tuned IndoBART with LDA topic modeling and IndoBERT embeddings to turn customer reviews into readable summaries.</p>
-          <div class="tags"><span class="tag">PyTorch</span><span class="tag">Hugging Face</span><span class="tag">NLP</span></div>
-          <a class="more" href="https://github.com/HaroldTanuwijaya/llm-summary-service-reworked">GitHub →</a>
-        </div>
-        <div class="card">
+          <p>Fine-tuned IndoBART with LDA topic modeling and IndoBERT embeddings to summarize customer reviews.</p>
+          <div class="stack">PyTorch · Hugging Face<br><a href="https://github.com/HaroldTanuwijaya/llm-summary-service-reworked">GitHub →</a></div>
+        </li>
+        <li>
           <h3>AI email assistant</h3>
           <p>Telegram bot that manages Gmail and Google Calendar through natural-language commands.</p>
-          <div class="tags"><span class="tag">Python</span><span class="tag">LLM</span><span class="tag">Google APIs</span></div>
-          <a class="more" href="https://www.linkedin.com/posts/haroldtanuwijaya_what-if-you-never-had-to-open-gmail-again-ugcPost-7445389756269539328-RK2n/">Demo post →</a>
-        </div>
-        <div class="card">
+          <div class="stack">Python · LLM · Google APIs<br><a href="https://www.linkedin.com/posts/haroldtanuwijaya_what-if-you-never-had-to-open-gmail-again-ugcPost-7445389756269539328-RK2n/">Demo post →</a></div>
+        </li>
+        <li>
           <h3>River Tubing web app</h3>
-          <p>Production e-commerce app for a local small business: products, orders and customer tools.</p>
-          <div class="tags"><span class="tag">Laravel</span><span class="tag">PHP</span></div>
-          <a class="more" href="https://github.com/HaroldTanuwijaya/RiverTubing-Web-Application">GitHub →</a>
-        </div>
-      </div>
+          <p>Production e-commerce app for a local small business.</p>
+          <div class="stack">Laravel · PHP<br><a href="https://github.com/HaroldTanuwijaya/RiverTubing-Web-Application">GitHub →</a></div>
+        </li>
+      </ul>
     </div>
   </section>
 
   <section class="section" id="experience">
     <div class="wrap">
-      <h2>Where I've worked</h2>
+      <div class="section-head">
+        <h2>Where I've worked</h2>
+      </div>
       <ol class="timeline">
         <li>
           <span class="when">Aug 2026 – now</span>
@@ -158,20 +223,20 @@
         </li>
         <li>
           <span class="when">2022 – 2026</span>
-          <div><h3>B.Sc. Informatics Engineering · GPA 3.82 / 4.00</h3><p>2nd place, 8-hour live coding competition (2025).</p></div>
+          <div><h3>Bachelor of Informatics Engineering · GPA 3.82 / 4.00</h3><p>2nd place, 8-hour live coding competition (2025).</p></div>
         </li>
       </ol>
     </div>
   </section>
 
-  <section class="section" id="contact">
+  <section class="contact" id="contact">
     <div class="wrap">
       <h2>Hiring for a remote AI role?</h2>
-      <p class="lead">Email is the fastest way to reach me.</p>
+      <a class="email" href="mailto:haroldtanu@gmail.com">haroldtanu@gmail.com</a>
       <div class="actions">
-        <a class="btn btn-primary" href="mailto:haroldtanu@gmail.com">haroldtanu@gmail.com</a>
+        <a class="btn btn-primary" href="cv/Harold-Tanuwijaya-AI-Engineer-CV.pdf">Download CV</a>
         <a class="btn" href="https://www.linkedin.com/in/haroldtanuwijaya/">LinkedIn</a>
-        <a class="btn" href="cv/Harold-Tanuwijaya-AI-Engineer-CV.pdf">Download CV</a>
+        <a class="btn" href="https://github.com/HaroldTanuwijaya">GitHub</a>
       </div>
     </div>
   </section>

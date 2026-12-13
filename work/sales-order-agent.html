@@ -26,14 +26,14 @@
 <main class="case">
   <div class="wrap">
     <a class="back-link" href="../index.html#work">← All case studies</a>
-    <p class="label">Case study · Maharum</p>
     <h1>Sales-order agent</h1>
+    <p class="meta">Case study · Maharum Group · AI Engineer</p>
     <p class="lead">An agentic chatbot inside the sales module that helps the sales team create sales orders by talking to it.</p>
 
-    <div class="stats">
-      <div class="stat"><strong>80%</strong><span>faster order processing</span></div>
-      <div class="stat"><strong>Lower</strong><span>labor costs</span></div>
-    </div>
+    <dl class="results">
+      <div><dt>80%</dt><dd>faster order processing</dd></div>
+      <div><dt>Lower</dt><dd>labor costs</dd></div>
+    </dl>
 
     <section>
       <h2>Problem</h2>
@@ -51,7 +51,7 @@
 
     <section>
       <h2>Architecture</h2>
-      <div class="diagram-full">
+      <div class="diagram-full" tabindex="0" role="region" aria-label="Architecture diagram, scrollable">
         <svg viewBox="0 0 760 240" role="img" aria-labelledby="sales-diagram-title">
           <title id="sales-diagram-title">Sales team chat sends a request to a FastAPI service, which runs a Claude agent. The agent calls lookup, other and create-order tools, which talk to the company system.</title>
           <defs><marker id="arrow-s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs>

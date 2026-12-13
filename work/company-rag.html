@@ -26,14 +26,14 @@
 <main class="case">
   <div class="wrap">
     <a class="back-link" href="../index.html#work">← All case studies</a>
-    <p class="label">Case study · Maharum</p>
     <h1>Company knowledge RAG</h1>
+    <p class="meta">Case study · Maharum Group · AI Engineer</p>
     <p class="lead">Retrieval-augmented generation that lets staff in HR, Finance and Sales ask questions about company documents and data in plain language.</p>
 
-    <div class="stats">
-      <div class="stat"><strong>90%+</strong><span>answer accuracy</span></div>
-      <div class="stat"><strong>Cloud + local</strong><span>models, chosen per use case</span></div>
-    </div>
+    <dl class="results">
+      <div><dt>90%+</dt><dd>answer accuracy</dd></div>
+      <div><dt>Cloud + local</dt><dd>models, chosen per use case</dd></div>
+    </dl>
 
     <section>
       <h2>Problem</h2>
@@ -53,7 +53,7 @@
 
     <section>
       <h2>Architecture</h2>
-      <div class="diagram-full">
+      <div class="diagram-full" tabindex="0" role="region" aria-label="Architecture diagram, scrollable">
         <svg viewBox="0 0 760 250" role="img" aria-labelledby="rag-diagram-title">
           <title id="rag-diagram-title">Documents are chunked, embedded and stored in pgvector. A staff question retrieves relevant chunks, which go to Claude API or local Qwen on Ollama to produce an answer. Monitoring records each step.</title>
           <defs><marker id="arrow-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs>
