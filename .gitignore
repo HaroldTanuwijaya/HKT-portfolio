@@ -3,3 +3,4 @@
 .impeccable/
 .claude/
 __pycache__/
+.env*
