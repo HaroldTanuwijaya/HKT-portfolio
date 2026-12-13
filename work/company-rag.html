@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Company knowledge RAG · Harold Tanuwijaya</title>
+  <meta name="description" content="Case study: RAG over company documents and data for HR, Finance and Sales, with 90%+ answer accuracy.">
+  <meta property="og:title" content="Company knowledge RAG · Harold Tanuwijaya">
+  <meta property="og:description" content="LangChain + pgvector RAG with Claude API and local Qwen, 90%+ answer accuracy.">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-name" href="../index.html">Harold Tanuwijaya</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="case">
+  <div class="wrap">
+    <a class="back-link" href="../index.html#work">← All case studies</a>
+    <p class="label">Case study · Maharum + Alfamart</p>
+    <h1>Company knowledge RAG</h1>
+    <p class="lead">Retrieval-augmented generation that lets staff in HR, Finance and Sales ask questions about company documents and data in plain language.</p>
+
+    <div class="stats">
+      <div class="stat"><strong>90%+</strong><span>answer accuracy</span></div>
+      <div class="stat"><strong>Cloud + local</strong><span>models, chosen per data sensitivity</span></div>
+    </div>
+
+    <section>
+      <h2>Problem</h2>
+      <p>Answers lived in scattered documents and systems. Finding them meant searching by hand or asking a colleague. A general chatbot would make things up, and some data was too sensitive to send to an outside model.</p>
+    </section>
+
+    <section>
+      <h2>What I built</h2>
+      <ul>
+        <li>An ingestion pipeline that splits company documents into chunks, embeds them and stores them in PostgreSQL with pgvector.</li>
+        <li>A LangChain retrieval flow that finds the most relevant chunks for each question and answers only from them.</li>
+        <li>Model routing: Claude API for general questions, and Qwen running locally on Ollama when the data must stay in-house.</li>
+        <li>Monitoring of questions, retrieved sources and answers, first with Langfuse and now with an in-house system.</li>
+        <li>The approach builds on an earlier RAG assistant I developed for enterprise documentation at Alfamart.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Architecture</h2>
+      <div class="diagram-full">
+        <svg viewBox="0 0 760 250" role="img" aria-labelledby="rag-diagram-title">
+          <title id="rag-diagram-title">Documents are chunked, embedded and stored in pgvector. A staff question retrieves relevant chunks, which go to Claude API or local Qwen on Ollama to produce an answer. Monitoring records each step.</title>
+          <defs><marker id="arrow-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs>
+          <text x="10" y="16" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#555">INGEST</text>
+          <text x="10" y="126" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#555">ASK</text>
+          <g fill="#fff" stroke="#555">
+            <rect x="10" y="28" width="120" height="44" rx="6"/>
+            <rect x="170" y="28" width="130" height="44" rx="6"/>
+            <rect x="340" y="28" width="120" height="44" rx="6"/>
+            <rect x="10" y="138" width="120" height="44" rx="6"/>
+            <rect x="170" y="138" width="130" height="44" rx="6"/>
+            <rect x="500" y="110" width="120" height="40" rx="6"/>
+            <rect x="500" y="166" width="120" height="40" rx="6"/>
+            <rect x="650" y="138" width="100" height="44" rx="6" stroke="#1f4e8c" stroke-width="2"/>
+            <rect x="170" y="210" width="450" height="30" rx="6" stroke-dasharray="4 3"/>
+          </g>
+          <g stroke="#555" fill="none" marker-end="url(#arrow-g)">
+            <path d="M130 50H168"/><path d="M300 50H338"/>
+            <path d="M130 160H168"/>
+            <path d="M400 72V150H302"/>
+            <path d="M300 156L498 130"/><path d="M300 164L498 186"/>
+            <path d="M620 130L648 152"/><path d="M620 186L648 168"/>
+          </g>
+          <g font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#111" text-anchor="middle">
+            <text x="70" y="55">Documents</text>
+            <text x="235" y="55">Chunk + embed</text>
+            <text x="400" y="55">pgvector</text>
+            <text x="70" y="165">Staff question</text>
+            <text x="235" y="157">Retrieve</text><text x="235" y="173" fill="#555">LangChain</text>
+            <text x="560" y="135">Claude API</text>
+            <text x="560" y="191">Qwen · Ollama</text>
+            <text x="700" y="165" fill="#1f4e8c">Answer</text>
+            <text x="395" y="230" fill="#555">Monitoring: Langfuse → in-house</text>
+          </g>
+        </svg>
+      </div>
+      <p class="diagram-note">Simplified; internal sources and data are confidential.</p>
+    </section>
+
+    <section>
+      <h2>Result</h2>
+      <p>Answers reach <strong>90%+ accuracy</strong> with very few errors, and sensitive questions never leave company infrastructure.</p>
+    </section>
+
+    <section>
+      <h2>Stack</h2>
+      <div class="tags"><span class="tag">LangChain</span><span class="tag">pgvector</span><span class="tag">PostgreSQL</span><span class="tag">Claude API</span><span class="tag">Ollama</span><span class="tag">Qwen</span><span class="tag">Langfuse</span><span class="tag">FastAPI</span></div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">© 2026 Harold Tanuwijaya · <a href="../index.html#contact">Contact</a></div>
+</footer>
+
+</body>
+</html>

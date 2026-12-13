@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sales-order agent · Harold Tanuwijaya</title>
+  <meta name="description" content="Case study: an agentic AI chatbot that helps a sales team create sales orders, 80% faster.">
+  <meta property="og:title" content="Sales-order agent · Harold Tanuwijaya">
+  <meta property="og:description" content="Agentic chatbot on Claude API that cut sales-order processing time by 80%.">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-name" href="../index.html">Harold Tanuwijaya</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="case">
+  <div class="wrap">
+    <a class="back-link" href="../index.html#work">← All case studies</a>
+    <p class="label">Case study · Maharum</p>
+    <h1>Sales-order agent</h1>
+    <p class="lead">An agentic chatbot inside the sales module that helps the sales team create sales orders by talking to it.</p>
+
+    <div class="stats">
+      <div class="stat"><strong>80%</strong><span>faster order processing</span></div>
+      <div class="stat"><strong>Lower</strong><span>labor cost per order</span></div>
+    </div>
+
+    <section>
+      <h2>Problem</h2>
+      <p>Creating a sales order meant the sales team looking up customers and products, checking details and entering everything by hand. It was slow, repetitive work that kept them away from selling.</p>
+    </section>
+
+    <section>
+      <h2>What I built</h2>
+      <ul>
+        <li>A chatbot in the sales module where the team describes the order in plain language.</li>
+        <li>An agent on the Claude API that decides which system tools to call: looking up customers and products, checking prices, and creating the order.</li>
+        <li>A Python/FastAPI service that connects the agent to the company system, so every action goes through the same rules as a manual order.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Architecture</h2>
+      <div class="diagram-full">
+        <svg viewBox="0 0 760 240" role="img" aria-labelledby="sales-diagram-title">
+          <title id="sales-diagram-title">Sales team chat sends a request to a FastAPI service, which runs a Claude agent. The agent calls lookup, pricing and create-order tools, which talk to the company system.</title>
+          <defs><marker id="arrow-s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs>
+          <g fill="#fff" stroke="#555">
+            <rect x="10" y="95" width="120" height="50" rx="6"/>
+            <rect x="170" y="95" width="120" height="50" rx="6"/>
+            <rect x="330" y="95" width="120" height="50" rx="6"/>
+            <rect x="490" y="25" width="120" height="44" rx="6"/>
+            <rect x="490" y="98" width="120" height="44" rx="6"/>
+            <rect x="490" y="171" width="120" height="44" rx="6" stroke="#1f4e8c" stroke-width="2"/>
+            <rect x="645" y="95" width="105" height="50" rx="6"/>
+          </g>
+          <g stroke="#555" fill="none" marker-end="url(#arrow-s)">
+            <path d="M130 120H168"/><path d="M290 120H328"/>
+            <path d="M450 112L488 50"/><path d="M450 120H488"/><path d="M450 128L488 190"/>
+            <path d="M610 47L643 108"/><path d="M610 120H643"/><path d="M610 193L643 132"/>
+          </g>
+          <g font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#111" text-anchor="middle">
+            <text x="70" y="117">Sales team</text><text x="70" y="134" fill="#555">chat</text>
+            <text x="230" y="117">FastAPI</text><text x="230" y="134" fill="#555">service</text>
+            <text x="390" y="117">AI agent</text><text x="390" y="134" fill="#555">Claude API</text>
+            <text x="550" y="52">Lookup tool</text>
+            <text x="550" y="125">Pricing tool</text>
+            <text x="550" y="198" fill="#1f4e8c">Create order</text>
+            <text x="697" y="117">Company</text><text x="697" y="134" fill="#555">system</text>
+          </g>
+        </svg>
+      </div>
+      <p class="diagram-note">Tool and system names are simplified; internal details are confidential.</p>
+    </section>
+
+    <section>
+      <h2>Result</h2>
+      <p>Order processing became about <strong>80% faster</strong>, and the sales team spends less time on data entry, which lowered the labor cost of each order.</p>
+    </section>
+
+    <section>
+      <h2>Stack</h2>
+      <div class="tags"><span class="tag">Claude API</span><span class="tag">Tool calling</span><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">REST APIs</span></div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">© 2026 Harold Tanuwijaya · <a href="../index.html#contact">Contact</a></div>
+</footer>
+
+</body>
+</html>

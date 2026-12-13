@@ -94,7 +94,9 @@ a.card:hover { border-color: var(--text-muted); }
 
 /* Diagrams */
 .diagram svg { display: block; width: 100%; height: auto; }
-.diagram-full { border: 1px solid var(--border); border-radius: 8px; padding: 20px; background: var(--surface-muted); margin: 8px 0 32px; }
+.diagram-full { border: 1px solid var(--border); border-radius: 8px; padding: 20px; background: var(--surface-muted); margin: 8px 0 8px; overflow-x: auto; }
+.diagram-full svg { min-width: 640px; }
+.diagram-note { font-size: 14px; color: var(--text-muted); margin: 0 0 32px; }
 
 /* Stats row */
 .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; margin-top: 40px; }
