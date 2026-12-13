@@ -32,7 +32,7 @@
 
     <div class="stats">
       <div class="stat"><strong>80%</strong><span>faster order processing</span></div>
-      <div class="stat"><strong>Lower</strong><span>labor cost per order</span></div>
+      <div class="stat"><strong>Lower</strong><span>labor costs</span></div>
     </div>
 
     <section>
@@ -44,8 +44,8 @@
       <h2>What I built</h2>
       <ul>
         <li>A chatbot in the sales module where the team describes the order in plain language.</li>
-        <li>An agent on the Claude API that decides which system tools to call: looking up customers and products, checking prices, and creating the order.</li>
-        <li>A Python/FastAPI service that connects the agent to the company system, so every action goes through the same rules as a manual order.</li>
+        <li>An agent on the Claude API that decides which system tools to call to get what it needs and create the order.</li>
+        <li>A Python/FastAPI service that connects the agent to the company system.</li>
       </ul>
     </section>
 
@@ -53,7 +53,7 @@
       <h2>Architecture</h2>
       <div class="diagram-full">
         <svg viewBox="0 0 760 240" role="img" aria-labelledby="sales-diagram-title">
-          <title id="sales-diagram-title">Sales team chat sends a request to a FastAPI service, which runs a Claude agent. The agent calls lookup, pricing and create-order tools, which talk to the company system.</title>
+          <title id="sales-diagram-title">Sales team chat sends a request to a FastAPI service, which runs a Claude agent. The agent calls lookup, other and create-order tools, which talk to the company system.</title>
           <defs><marker id="arrow-s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs>
           <g fill="#fff" stroke="#555">
             <rect x="10" y="95" width="120" height="50" rx="6"/>
@@ -74,7 +74,7 @@
             <text x="230" y="117">FastAPI</text><text x="230" y="134" fill="#555">service</text>
             <text x="390" y="117">AI agent</text><text x="390" y="134" fill="#555">Claude API</text>
             <text x="550" y="52">Lookup tool</text>
-            <text x="550" y="125">Pricing tool</text>
+            <text x="550" y="125">Other tools</text>
             <text x="550" y="198" fill="#1f4e8c">Create order</text>
             <text x="697" y="117">Company</text><text x="697" y="134" fill="#555">system</text>
           </g>
@@ -85,7 +85,7 @@
 
     <section>
       <h2>Result</h2>
-      <p>Order processing became about <strong>80% faster</strong>, and the sales team spends less time on data entry, which lowered the labor cost of each order.</p>
+      <p>Order processing became about <strong>80% faster</strong>, and the sales team spends less time on data entry, which lowered labor costs.</p>
     </section>
 
     <section>

@@ -26,13 +26,13 @@
 <main class="case">
   <div class="wrap">
     <a class="back-link" href="../index.html#work">← All case studies</a>
-    <p class="label">Case study · Maharum + Alfamart</p>
+    <p class="label">Case study · Maharum</p>
     <h1>Company knowledge RAG</h1>
     <p class="lead">Retrieval-augmented generation that lets staff in HR, Finance and Sales ask questions about company documents and data in plain language.</p>
 
     <div class="stats">
       <div class="stat"><strong>90%+</strong><span>answer accuracy</span></div>
-      <div class="stat"><strong>Cloud + local</strong><span>models, chosen per data sensitivity</span></div>
+      <div class="stat"><strong>Cloud + local</strong><span>models, chosen per use case</span></div>
     </div>
 
     <section>
@@ -45,7 +45,7 @@
       <ul>
         <li>An ingestion pipeline that splits company documents into chunks, embeds them and stores them in PostgreSQL with pgvector.</li>
         <li>A LangChain retrieval flow that finds the most relevant chunks for each question and answers only from them.</li>
-        <li>Model routing: Claude API for general questions, and Qwen running locally on Ollama when the data must stay in-house.</li>
+        <li>Models: Claude API, or Qwen running locally on Ollama, chosen per use case for cost, performance and data privacy.</li>
         <li>Monitoring of questions, retrieved sources and answers, first with Langfuse and now with an in-house system.</li>
         <li>The approach builds on an earlier RAG assistant I developed for enterprise documentation at Alfamart.</li>
       </ul>
@@ -95,7 +95,7 @@
 
     <section>
       <h2>Result</h2>
-      <p>Answers reach <strong>90%+ accuracy</strong> with very few errors, and sensitive questions never leave company infrastructure.</p>
+      <p>Answers reach <strong>90%+ accuracy</strong>.</p>
     </section>
 
     <section>

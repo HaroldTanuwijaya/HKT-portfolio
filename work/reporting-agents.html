@@ -43,9 +43,9 @@
       <h2>What I built</h2>
       <ul>
         <li>AI agents that call internal APIs to collect the data each report needs.</li>
-        <li>Report generation that turns that data into the format each team already uses.</li>
+        <li>Report generation from that data, delivered to the team that needs it.</li>
         <li>An agent flow for product sample requests, so requests are gathered and passed on without manual re-typing.</li>
-        <li>Python/FastAPI services that run the agents on a schedule or on request.</li>
+        <li>Python/FastAPI services that run the agents.</li>
       </ul>
     </section>
 
@@ -53,7 +53,7 @@
       <h2>Architecture</h2>
       <div class="diagram-full">
         <svg viewBox="0 0 760 220" role="img" aria-labelledby="report-diagram-title">
-          <title id="report-diagram-title">A schedule or a request starts an AI agent. The agent calls internal APIs for finance, sales and sample data, builds the report, and delivers it to the team.</title>
+          <title id="report-diagram-title">A request starts an AI agent. The agent calls internal APIs for finance, sales and sample data, builds the report, and delivers it to the team.</title>
           <defs><marker id="arrow-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs>
           <g fill="#fff" stroke="#555">
             <rect x="10" y="85" width="120" height="50" rx="6"/>
@@ -71,7 +71,7 @@
             <path d="M610 110H643"/>
           </g>
           <g font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#111" text-anchor="middle">
-            <text x="70" y="107">Schedule</text><text x="70" y="124" fill="#555">or request</text>
+            <text x="70" y="107">Report</text><text x="70" y="124" fill="#555">request</text>
             <text x="230" y="107">AI agent</text><text x="230" y="124" fill="#555">FastAPI</text>
             <text x="395" y="47">Finance data</text>
             <text x="395" y="115">Sales data</text>
