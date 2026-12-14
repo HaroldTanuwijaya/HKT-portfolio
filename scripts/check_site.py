@@ -10,7 +10,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 IGNORED_DIRS = {".git", ".superpowers", ".impeccable", "docs", "scripts", ".vercel"}
-REQUIRED_NUMBERS = ("80%", "70%", "90%+")
+REQUIRED_NUMBERS = ("80%", "70%", "99%")
 # Indonesian mobile numbers in any common spacing: +62 8xx..., 08xx...
 PHONE_PATTERN = re.compile(r"(?:\+62|\b0)\s?8\d{2}[\s-]?\d{3,4}[\s-]?\d{3,5}")
 GLOW_PATTERN = re.compile(r"(?:box|text)-shadow\s*:\s*0(?:px)?\s+0(?:px)?\s+\d+px\s+#", re.IGNORECASE)

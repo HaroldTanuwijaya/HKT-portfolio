@@ -15,7 +15,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 class CheckSiteTests(unittest.TestCase):
     def test_no_phone_number(self):
         self.assertEqual(len(check_site.find_phone_numbers("call +62 819 5300 0054")), 1)
-        self.assertEqual(check_site.find_phone_numbers("80% faster, 90%+ accuracy, 2022 - 2026"), [])
+        self.assertEqual(check_site.find_phone_numbers("80% faster, 99% accuracy, 2022 - 2026"), [])
 
     def test_local_links_resolve(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -35,7 +35,7 @@ class CheckSiteTests(unittest.TestCase):
             (root / "index.html").write_text("80% and 70%")
             problems = check_site.missing_numbers(root)
             self.assertEqual(len(problems), 1)
-            self.assertIn("90%+", problems[0])
+            self.assertIn("99%", problems[0])
 
     def test_banned_styles(self):
         self.assertEqual(len(check_site.banned_styles("a { background: linear-gradient(red, blue); }")), 1)
